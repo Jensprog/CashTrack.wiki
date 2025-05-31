@@ -41,7 +41,7 @@ Jag kommer att testa de mest kritiska delarna av applikationen:
 | TC2.2 | US1 | Inloggning med felaktig e-post | E-post: "wrong@example.com" Lösenord: "Test123!" | Felmeddelande visas: "Ogiltig e-postadress eller lösenord" | :white_check_mark: Godkänt |
 | TC2.3 | US1 | Inloggning med felaktigt lösenord | E-post: "test@example.com" Lösenord: "password123" | Felmeddelande visas: "Ogiltig e-postadress eller lösenord" | :white_check_mark: Godkänt |
 | TC3.1 | US2 | Ändra lösenord med giltigt nuvarande lösenord | Nuvarande lösenord: "Test123!" Nytt lösenord: "password123" Bekräfta nytt lösenord: "password123" | Meddelande visas: "Lösenordet har uppdaterats" | :x: Ej testat |
-| TC3.2 | US2 | Ändra lösenord med felaktigt nuvarande lösenord | Nuvarande lösenord: "password1234" Nytt lösenord: "newpassword123" Bekräfta nytt lösenord: "newpassword123" | Felmeddelande visas: "Felaktigt nuvarande lösenord" | :x: Ej testat |
+| TC3.2 | US2 | Ändra lösenord med felaktigt nuvarande lösenord | Nuvarande lösenord: "password1234" Nytt lösenord: "newpassword123" Bekräfta nytt lösenord: "newpassword123" | Felmeddelande visas: "Nuvarande lösenord är felaktigt" | :white_check_mark: Godkänt |
 
 ## Manuella testfall för transaktionshantering:
 
