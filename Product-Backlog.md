@@ -1,13 +1,3 @@
-- **Unikt id**: Varje krav måste ha en unik identifierare
-- **Tydligt förklarande namn**: Namnet ska beskriva kravet koncist
-- **Typ/klassificering**: Kategorisera enligt lämplig modell (t.ex. Projektkrav, Kvalitetskrav, Funktionellt krav, FURPS+)
-- **Status**: Ange kravets aktuella status (implementerat, testat, ogiltigt, etc.)
-- **Tydlig beskrivning**: Kravet ska beskrivas så att det är enkelt att förstå
-- **Testbart**: Det måste vara möjligt att verifiera kravet, med referens till testfall
-- **Icke motsägelsefullt**: Krav får inte vara i konflikt med varandra
-- **Prioritet**: Kravets viktighet i förhållande till andra krav
-- **Beroenden**: Referenser till andra krav som detta krav är beroende av
-
 ## Användarhantering (Kravspec 1.1)
 
 | ID | Namn | Beskrivning | Typ | Prioritet | Status | Testmetod | Beroenden |
