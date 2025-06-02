@@ -1,8 +1,4 @@
-> I kravspecifikationen beskriver du din applikations olika krav.
-
 # 1. Funktionella krav (Frivilligt)
-
-> Systemkrav samt User Stories kopplade till kraven.
 
 ## 1.1 Användarhantering
 
@@ -88,8 +84,6 @@ User Stories:
 
 # 2. Ickefunktionella produktkrav (non-functional product requirements)
 
-> Definierade kvalitetskrav i appen.
-
 ## 2.1 Användarvänlighet
 
 - Systemet ska ha ett intuitivt gränssnitt som är lätt att lära sig.
@@ -117,8 +111,6 @@ User Stories:
 
 # 3. Organisationskrav (non-functional organizational requirements)
 
-> Krav kring hur du ska arbeta och hur utvecklingen ska ske. Exempel på krav kan vara programspråk, utvecklingsmiljö, och/eller vilka plattformar systemet ska köras/levereras på.
-
 ## 3.1 Versionshantering
 
 Jag kommer att använda git och gitlab för versionshantering. Jag kommer börja använda mig av branches för att ha en main branch där allt fungerar, medan jag har en feature branch där jag utvecklar och testar tills det jag jobbar med fungerar och sedan mergar feature branchen med main branch. Det känns som ett bra arbetssätt för att hålla main branch så ren som möjligt utan några medvetna fel.
@@ -144,8 +136,6 @@ Eftersom jag kommer använda mig av Next.js så kommer jag dokumentera mina API-
 
 ## 4.1 Etiska krav
 
-> Vilka eventuella etiska förhållningsregler och krav har din applikation? Är det moraliskt försvarbart att skapa den applikation du tänker dig skapa? Finns det någon individ som kan komma till skada fysiskt eller känslomässigt av din applikation? Vad kan hända om applikationen brister i funktion eller säkerhet? Finns det miljö eller samhälleliga aspekter som bör beaktas?
-
 Med tanke på att jag ska hantera ekonomisk data så behöver min databas vara säker och därför är säkerheten central i min applikation. För att åstadkomma detta så har jag följande planer.
 
 - Användarnas data skyddas i databasen genom user_id vilket inte direkt exponerar en individs mailadress, vilket är användarnamnet vid registrering.
@@ -153,8 +143,6 @@ Med tanke på att jag ska hantera ekonomisk data så behöver min databas vara s
 - Användare kommer ha full kontroll över sin egna ekonomi. Eftersom man behöver lägga till alla inkomster och utgifter själv så är det något individen kontrollerar helt själv.
 
 # 4.2 Lagar & Standarder
-
-> Kommer du att hantera användaruppgifter? Om så, hur kommer du att hantera dessa personuppgifter och hur kommer du att upplysa användaren om att detta görs och hur användaren går tillväga för att radera dessa i enlighet med GDPR.
 
 - Jag kommer se till att ett meddelande visas vid registrering att jag lagrar användarens data, men endast nödvändig data för att applikationen ska fungera.
 - Eventuellt beroende på tid så skulle det vara optimalt att låta användaren hämta sin personliga data.
