@@ -1,5 +1,3 @@
-> ## Testrapport iteration 2
-
 **Datum:** 3 maj 2025\
 **Gitlab-commit:** [88afb924](https://gitlab.lnu.se/1dv613/student/jk224vx/projects/cashtrack/-/commit/88afb9241a84120520308b86f6a60b67c576eea8 "Updated the Dockerfile.") (Lokalt) & [6a10b200](https://gitlab.lnu.se/1dv613/student/jk224vx/projects/cashtrack/-/commit/6a10b200f43b33c4a3eefb65948cfcb69eda54a2) (Produktion)\
 **Referens till testplan:** [Se Testspecifikation dokument](https://gitlab.lnu.se/1dv613/student/jk224vx/project/-/wikis/Testning/Testspecifikation)
