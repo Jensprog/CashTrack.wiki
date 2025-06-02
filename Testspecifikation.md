@@ -19,7 +19,7 @@ I detta projekt kommer jag att fokusera på manuella tester för att validera de
 
 * **Utvecklingsmiljö**: Lokal Next.js-server (npm run dev)
 * **Testdatabas**: Lokal MySQL-databas via Docker
-* **Webbläsare**: Firefox för att säkerställa kompatibilitet
+* **Webbläsare**: Firefox & Google Chrome för att säkerställa kompatibilitet
 * **API-testning**: Postman för att testa backend API-endpoints direkt
 
 ## Testfokus
