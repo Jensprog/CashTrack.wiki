@@ -1,5 +1,3 @@
-> ## Testrapport iteration 2
-
 **Datum:** 25 april 2025\
 **Gitlab-commit:** [7771bb15](https://gitlab.lnu.se/1dv613/student/jk224vx/projects/cashtrack/-/commit/7771bb15c171edd8b5f1b1fb4374712c6d2ddbc1)\
 **Referens till testplan:** [Se Testspecifikation dokument](https://gitlab.lnu.se/1dv613/student/jk224vx/project/-/wikis/Testning/Testspecifikation)
