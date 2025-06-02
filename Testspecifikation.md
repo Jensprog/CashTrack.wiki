@@ -791,7 +791,6 @@ För att köra stresstesterna, se till att applikationen körs med `npm run dev`
 För varje test dokumenteras:
 
 * Datum för testet
-* Testutförare
 * Resultat (Godkänt/Underkänt)
 * Vid underkänt: beskrivning av felet och eventuella steg för att reproducera
 ```
