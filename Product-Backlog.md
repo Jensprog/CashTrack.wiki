@@ -47,10 +47,10 @@ PB019 | Ändra lösenord | Funktionalitet för att ändra lösenord på befintli
 
 | ID | Namn | Beskrivning | Typ | Prioritet | Status | Testmetod | Beroenden |
 |----|------|-------------|-----|-----------|--------|-----------|-----------|
-| PB036 | Lägg till sparkontofunktion | Se [kravspec 1.6](https://github.com/Jensprog/CashTrack/wiki/Kravspecifikation#16-sparkonto) | Funktionellt | 18 | Ej påbörjad | Manuellt testfall: Skapa ett sparkonto och verifiera att det visas i systemet | PB002 |
-| PB037 | Överföring mellan konton | Se [kravspec 1.6](https://github.com/Jensprog/CashTrack/wiki/Kravspecifikation#16-sparkonto) | Funktionellt | 19 | Ej påbörjad | Manuellt testfall: Överför 1000 kr från vanligt konto till sparkonto och verifiera att beloppen uppdateras korrekt | PB036 |
-| PB038 | Sparkontoöversikt | Se [kravspec 1.6](https://github.com/Jensprog/CashTrack/wiki/Kravspecifikation#16-sparkonto) | Funktionellt | 20 | Ej påbörjad | Manuellt testfall: Kontrollera att sparkontots saldo visas korrekt och att historiken stämmer | PB036 |
-| PB039 | Sparmål | Se [kravspec 1.6](https://github.com/Jensprog/CashTrack/wiki/Kravspecifikation#16-sparkonto) | Funktionellt | 22 | Ej påbörjad | Manuellt testfall: Skapa sparmål på 10000 kr, överför 2500 kr och kontrollera att framstegsindikator visar 25% | PB036 |
+| PB036 | Lägg till sparkontofunktion | Användare ska kunna skapa sparkonto. Se [kravspec 1.6](https://github.com/Jensprog/CashTrack/wiki/Kravspecifikation#16-sparkonto) | Funktionellt | 18 | Ej påbörjad | Manuellt testfall: Skapa ett sparkonto och verifiera att det visas i systemet | PB002 |
+| PB037 | Överföring mellan konton | Användare ska kunna överföra pengar mellan konton. Se [kravspec 1.6](https://github.com/Jensprog/CashTrack/wiki/Kravspecifikation#16-sparkonto) | Funktionellt | 19 | Ej påbörjad | Manuellt testfall: Överför 1000 kr från vanligt konto till sparkonto och verifiera att beloppen uppdateras korrekt | PB036 |
+| PB038 | Sparkontoöversikt | Användare ska ha möjligheten att se en översikt. Se [kravspec 1.6](https://github.com/Jensprog/CashTrack/wiki/Kravspecifikation#16-sparkonto) | Funktionellt | 20 | Ej påbörjad | Manuellt testfall: Kontrollera att sparkontots saldo visas korrekt och att historiken stämmer | PB036 |
+| PB039 | Sparmål | Användare ska ha möjligheten att skapa sparmål. Se [kravspec 1.6](https://github.com/Jensprog/CashTrack/wiki/Kravspecifikation#16-sparkonto) | Funktionellt | 22 | Ej påbörjad | Manuellt testfall: Skapa sparmål på 10000 kr, överför 2500 kr och kontrollera att framstegsindikator visar 25% | PB036 |
 
 ## Budgetanalys (Kravspec 1.7)
 
