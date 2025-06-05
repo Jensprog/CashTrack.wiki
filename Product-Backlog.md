@@ -3,9 +3,9 @@
 ID | Namn | Beskrivning | Typ | Prioritet | Status | Testmetod | Beroenden
 -- | -- | -- | -- | -- | -- | -- | --
 PB001 | Användarregistrering | Funktionalitet för att skapa användarkonto. Se [kravspec 1.1](https://github.com/Jensprog/CashTrack/wiki/Kravspecifikation#11-användarhantering) | Funktionellt | 1 | Klar :white_check_mark: | Manuellt testfall: Registrera konto med e-post test@example.com och lösenord Test123! | Ingen
-PB002 | Användarinloggning | Funktionalitet för att logga in på befintligt konto. Se kravspec 1.1 | Funktionellt | 1 | Klar :white_check_mark: | Manuellt testfall: Logga in med e-post test@example.com och lösenord Test123! | PB001
-PB040 | Användarprofil | Funktionalitet för att samla användarens kontouppgifter. Se kravspec 1.1 | Funktionallet | 27 | Klar :white_check_mark: | Manuelt testfall: Tryck på test.example och i dropdown menyn "Mitt konto". | PB001 & PB002
-PB019 | Ändra lösenord | Funktionalitet för att ändra lösenord på befintligt konto. Se kravspec 1.1 | Funktionellt | 12 | Klar :white_check_mark: | Manuellt testfall: Ändra lösenord från Test123! till NewTest456! | PB002
+PB002 | Användarinloggning | Funktionalitet för att logga in på befintligt konto. [kravspec 1.1](https://github.com/Jensprog/CashTrack/wiki/Kravspecifikation#11-användarhantering) | Funktionellt | 1 | Klar :white_check_mark: | Manuellt testfall: Logga in med e-post test@example.com och lösenord Test123! | PB001
+PB040 | Användarprofil | Funktionalitet för att samla användarens kontouppgifter. [kravspec 1.1](https://github.com/Jensprog/CashTrack/wiki/Kravspecifikation#11-användarhantering) | Funktionallet | 27 | Klar :white_check_mark: | Manuelt testfall: Tryck på test.example och i dropdown menyn "Mitt konto". | PB001 & PB002
+PB019 | Ändra lösenord | Funktionalitet för att ändra lösenord på befintligt konto. [kravspec 1.1](https://github.com/Jensprog/CashTrack/wiki/Kravspecifikation#11-användarhantering) | Funktionellt | 12 | Klar :white_check_mark: | Manuellt testfall: Ändra lösenord från Test123! till NewTest456! | PB002
 
 </body></html>## Användarhantering (Kravspec 1.1)
 
