@@ -11,9 +11,9 @@ PB019 | Ändra lösenord | Funktionalitet för att ändra lösenord på befintli
 
 | ID | Namn | Beskrivning | Typ | Prioritet | Status | Testmetod | Beroenden |
 |----|------|-------------|-----|-----------|--------|-----------|-----------|
-| PB003 | Lägg till databasstruktur för användarkonton | Lagra användaruppgifter i databas. Se [[kravspec 1.2](https://github.com/Jensprog/CashTrack/wiki/Kravspecifikation#12-databashantering)](https://github.com/Jensprog/CashTrack/wiki/Kravspecifikation#12-databashantering) | Funktionellt | 2 | Klar :white_check_mark: | Manuellt testfall: Registrera en användare och verifiera att uppgifterna lagrats i databasen | PB001 |
-| PB010 | Lägg till databasstruktur för transaktioner | Lagra transaktionsdata i databas. Se [[kravspec 1.2](https://github.com/Jensprog/CashTrack/wiki/Kravspecifikation#12-databashantering)](https://github.com/Jensprog/CashTrack/wiki/Kravspecifikation#12-databashantering) | Funktionellt | 6 | Klar :white_check_mark: | Manuellt testfall: Skapa en transaktion och kontrollera ifall den lagrats i databasen | PB004 |
-| PB015 | Lägg till databasstruktur för kategorier | Lagra kategoridata i databas. Se [[kravspec 1.2](https://github.com/Jensprog/CashTrack/wiki/Kravspecifikation#12-databashantering)](https://github.com/Jensprog/CashTrack/wiki/Kravspecifikation#12-databashantering) | Funktionellt | 9 | Klar :white_check_mark: | Manuellt testfall: Skapa en kategori och verifiera att den lagrats i databasen | PB011 |
+| PB003 | Lägg till databasstruktur för användarkonton | Lagra användaruppgifter i databas. Se [kravspec 1.2](https://github.com/Jensprog/CashTrack/wiki/Kravspecifikation#12-databashantering) | Funktionellt | 2 | Klar :white_check_mark: | Manuellt testfall: Registrera en användare och verifiera att uppgifterna lagrats i databasen | PB001 |
+| PB010 | Lägg till databasstruktur för transaktioner | Lagra transaktionsdata i databas. Se [kravspec 1.2](https://github.com/Jensprog/CashTrack/wiki/Kravspecifikation#12-databashantering) | Funktionellt | 6 | Klar :white_check_mark: | Manuellt testfall: Skapa en transaktion och kontrollera ifall den lagrats i databasen | PB004 |
+| PB015 | Lägg till databasstruktur för kategorier | Lagra kategoridata i databas. Se [kravspec 1.2](https://github.com/Jensprog/CashTrack/wiki/Kravspecifikation#12-databashantering) | Funktionellt | 9 | Klar :white_check_mark: | Manuellt testfall: Skapa en kategori och verifiera att den lagrats i databasen | PB011 |
 
 ## Transaktionshantering (Kravspec 1.3)
 
