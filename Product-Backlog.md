@@ -56,7 +56,7 @@
 
 | ID | Namn | Beskrivning | Typ | Prioritet | Status | Testmetod | Beroenden |
 |----|------|-------------|-----|-----------|--------|-----------|-----------|
-| PB050 | Skapa utgiftsdiagram | Implementera cirkeldiagram för visualisering av utgifter per kategori | Funktionellt | 23 | Klar :white_check_mark: | Manuellt testfall: Verifiera att cirkeldiagrammet visar utgifter korrekt och är interaktivt | PB004, PB005, PB011 |
+| PB050 | Skapa utgiftsdiagram | Implementera cirkeldiagram för visualisering av utgifter per kategori. Se Se [kravspec 1.7](https://gitlab.lnu.se/1dv613/student/jk224vx/project/-/wikis/Dokument/Kravspecifikation#15-ekonomisk-%C3%B6versikt) | Funktionellt | 23 | Klar :white_check_mark: | Manuellt testfall: Verifiera att cirkeldiagrammet visar utgifter korrekt och är interaktivt | PB004, PB005, PB011 |
 | PB051 | Växling mellan belopp och procent | Implementera funktion för att växla visningsläge mellan belopp och procent | Funktionellt | 24 | Klar :white_check_mark: | Manuellt testfall: Testa att växla mellan belopp- och procentvisning och verifiera att data uppdateras korrekt | PB050 |
 | PB052 | Datumfiltrering i utgiftsdiagram | Implementera datumfilter i utgiftsdiagrammet | Funktionellt | 25 | Klar :white_check_mark: | Manuellt testfall: Filtrera utgifter baserat på olika datumintervall och verifiera att diagrammet uppdateras | PB050, PB016 |
 | PB053 | Utgiftstabellvisning | Implementera detaljerad tabellvisning av utgifter per kategori som kompletterar diagrammet | Funktionellt | 26 | Klar :white_check_mark: | Manuellt testfall: Verifiera att tabellen visar samma data som diagrammet med korrekt formatering | PB050 |
